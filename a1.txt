@@ -1,2 +1,6 @@
 hello
+<<<<<<< HEAD
 hii
+=======
+This is from feature 2
+>>>>>>> feature-2
