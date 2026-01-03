@@ -1,6 +1,10 @@
 hello
 <<<<<<< HEAD
+<<<<<<< HEAD
 master
 =======
 hii
 >>>>>>> feature-1
+=======
+This is from feature 2
+>>>>>>> feature-2
