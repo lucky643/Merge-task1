@@ -1,2 +1,6 @@
 hello
+<<<<<<< HEAD
 master
+=======
+hii
+>>>>>>> feature-1
